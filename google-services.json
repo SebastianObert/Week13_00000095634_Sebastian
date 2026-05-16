@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "173074875512",
+    "project_id": "if670-week12-notif",
+    "storage_bucket": "if670-week12-notif.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173074875512:android:3f374b4dad13be7179198d",
+        "android_client_info": {
+          "package_name": "com.sebastian.week12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT9noMOnJzz2tgTLZnnzlnyYLHoCzs2VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
